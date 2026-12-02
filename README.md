@@ -10,10 +10,10 @@
 
 ## About Me
 
-- 💻 **Full Stack Developer** building web apps end to end, from UI to database
-- 🏆 **Hackathon enthusiast**: I love turning ideas into working products under tight deadlines
-- 🤖 **Currently learning** Machine Learning & Generative AI (LangChain, Pandas, NumPy)
-- 🚀 **Always shipping**: small projects, fast iterations, real feedback
+- **Full Stack Developer** building web apps end to end, from UI to database
+- **Hackathon enthusiast**: I love turning ideas into working products under tight deadlines
+- **Currently learning** Machine Learning & Generative AI (LangChain, Pandas, NumPy)
+- **Always shipping**: small projects, fast iterations, real feedback
 
 ---
 
@@ -55,7 +55,7 @@
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 <div align="center">
 
